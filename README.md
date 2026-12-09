@@ -5,7 +5,7 @@
   <img src="assets/hero-light.svg" alt="Siddharth Pandalai, Senior Android Engineer. Production work at Dice.tech, the Kotlin Multiplatform core extracted from it, the four apps that core carries, and what was published in the open." width="1000"/>
 </picture>
 
-At [Dice.tech](https://dice.tech/) I owned the Android platform: ~964k lines, 772k of them Kotlin, serving **50,000+ MAU** and **22,000+ DAU**.
+Senior Android and Kotlin Multiplatform engineer, five years in Kotlin, now aiming at Lead and Principal roles. Since April 2026 I am Founding Engineer and Tech Lead at **Neev Technologies**, building ERP systems on ERPNext and Frappe. Before that, from June 2023 to October 2026, I was the technical owner and Product Owner of the Android platform at [Dice.tech](https://dice.tech/): ~964k lines, 772k of them Kotlin, serving **50,000+ MAU** and **22,000+ DAU**.
 
 [Portfolio](https://siddharth-pandalai.vercel.app) &nbsp;·&nbsp; [Interactive CV](https://siddharth-pandalai.vercel.app/resume) &nbsp;·&nbsp; [Hire me](https://siddharth-pandalai.vercel.app/hire) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/siddharth-pandalai)
 
@@ -83,18 +83,18 @@ checked against the Play Store and Internet Archive crawls rather than memory.
 
 Nothing became a library until a second consumer needed the same logic.
 
-- [**kmp-toolkit**](https://github.com/darkpandawarrior/kmp-toolkit): 40 modules. Typed `Result`, an MVI core, an offline-first store, network, security, on-device AI behind one seam, a 19-provider payment abstraction. MIT.
-- [**kmp-build-logic**](https://github.com/darkpandawarrior/kmp-build-logic): 17 authored convention plugins, vendored by `includeBuild` across five repos, so a version bump happens once.
+- [**kmp-toolkit**](https://github.com/darkpandawarrior/kmp-toolkit): 46 modules. Typed `Result`, an MVI core, an offline-first store, network, security, on-device AI behind one seam, a 19-provider payment abstraction. MIT.
+- [**kmp-build-logic**](https://github.com/darkpandawarrior/kmp-build-logic): 18 authored convention plugins, vendored by `includeBuild` across five repos, so a version bump happens once.
 - [**kmp-app-template**](https://github.com/darkpandawarrior/kmp-app-template): the app shape the toolkit slots into, buildable on day one.
 
 <details>
-<summary><b>Dependency graph</b> &nbsp;·&nbsp; 40 modules, 55 internal edges, layered by computed depth</summary>
+<summary><b>Dependency graph</b> &nbsp;·&nbsp; 46 modules, 64 internal edges, layered by computed depth</summary>
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/modules-dark.svg" />
-  <img src="assets/modules-light.svg" alt="kmp-toolkit dependency graph: 40 modules and 55 internal dependencies, laid out by computed dependency depth" width="100%" />
+  <img src="assets/modules-light.svg" alt="kmp-toolkit dependency graph: 46 modules and 64 internal dependencies, laid out by computed dependency depth" width="100%" />
 </picture>
 
 Parsed from `settings.gradle.kts` and each module's build file. The columns are
@@ -119,6 +119,10 @@ project that produced ten things worth writing down.
 
 </details>
 
+## Shipped and checkable
+
+Apps with a public store listing: [Dice Employee HQ](https://play.google.com/store/apps/details?id=io.eka.ekav2), where I took the rating from 1.6 stars on 67 reviews to 4.5 on 27,300, and [Jugnoo](https://play.google.com/store/apps/details?id=product.clicklabs.jugnoo), where I worked on the rider and driver apps and the white-label system behind 150+ client apps. The rest of this page is built the same way: a figure you can click and count.
+
 ## What I do
 
 One platform, seen at different layers. Depth is behind the links.
@@ -127,7 +131,9 @@ One platform, seen at different layers. Depth is behind the links.
 |---|---|---|
 | **Android at scale** | Dice platform: GPS pipeline, Compose migration, crash and concurrency work, security hardening | 50k MAU, 85% fewer crashes |
 | **Platform ownership** | Jugnoo's white-label estate and the automation that shipped it | 173 apps on Play, 80% less delivery time |
-| **Libraries and build** | [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit), [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic), [kmp-app-template](https://github.com/darkpandawarrior/kmp-app-template) | 40 modules, 17 plugins |
+| **Platform and agentic** | ERP systems at Neev Technologies on one ERPNext and Frappe platform forked per client. I wrote the AI assistant layer, and every capability ships off by default with a test that proves it | 502 of 857 PRs merged across six repos |
+| **Agent harness** | A private repo that holds the AI layer for three coding CLIs: shared skills, agents, hooks, a swarm bus, cross-lab verification and a claim audit that checks every public line about my work | 484 PRs merged in about five months |
+| **Libraries and build** | [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit), [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic), [kmp-app-template](https://github.com/darkpandawarrior/kmp-app-template) | 46 modules, 18 plugins |
 | **Tooling** | The generators that draw this page, and the guards that fail when their data ages | every figure machine-checked |
 | **Writing and games** | [The Loopdown](https://github.com/darkpandawarrior/the-loopdown), [Gaddi](https://github.com/darkpandawarrior/Gaddi) | one war story, four platforms |
 
@@ -138,12 +144,12 @@ One platform, seen at different layers. Depth is behind the links.
 
 | Repo | What it is | Its number |
 |---|---|---|
-| [Doori](https://github.com/darkpandawarrior/Doori) | Mileage and trip tracking, offline-first, Ktor backend | 49 modules, 5 platforms |
-| [PaymentsLab-KMP](https://github.com/darkpandawarrior/PaymentsLab-KMP) | Every payment gateway behind one abstraction, each transaction's lifecycle visible | 46 modules |
+| [Doori](https://github.com/darkpandawarrior/Doori) | Mileage and trip tracking, offline-first, Ktor backend | 52 modules, 5 platforms |
+| [PaymentsLab-KMP](https://github.com/darkpandawarrior/PaymentsLab-KMP) | Every payment gateway behind one abstraction, each transaction's lifecycle visible | 44 modules |
 | [Gaddi](https://github.com/darkpandawarrior/Gaddi) | Bluffing card game, ISMCTS and LLM opponents on a byte-for-byte deterministic engine | Android, iOS, Desktop, Web |
 | [cv-siddharth](https://github.com/darkpandawarrior/cv-siddharth) | This portfolio: React 19, multi-provider LLM chat, and the generator farm behind every number | test count gated, not hand-typed |
 | [cv-siddharth-kmp](https://github.com/darkpandawarrior/cv-siddharth-kmp) | The same portfolio in one Kotlin `commonMain`, rendering to Wasm, Desktop, Android, iOS | near dependency-free |
-| **Candidai** [(case study)](https://siddharth-pandalai.vercel.app/project/candidai) | Local-first AI career-intelligence dashboard: resume onboarding, reverse-ATS discovery (87 providers), evidence-based fit scoring. Built on the open-source [career-ops](https://github.com/career-ops-hq/career-ops) engine. Private while v1 lands | case study is public |
+| **Candidai** [(case study)](https://siddharth-pandalai.vercel.app/project/candidai) | Local-first AI career-intelligence dashboard: resume onboarding, reverse-ATS discovery (167 providers), evidence-based fit scoring. Built on the open-source [career-ops](https://github.com/career-ops-hq/career-ops) engine. Private while v1 lands | case study is public |
 | [The Loopdown](https://github.com/darkpandawarrior/the-loopdown) | One war story from a real project, adapted to four platforms | 4 channels |
 | [SINC-P](https://github.com/darkpandawarrior/SINC-P) | Statutory student grievance redressal, UGC 2023 compliant, with an SLA clock | compliance-cited |
 
@@ -151,7 +157,9 @@ One platform, seen at different layers. Depth is behind the links.
 
 ## Open source
 
-**24 merged PRs** to [career-ops](https://github.com/career-ops-hq/career-ops) (⭐70k+): two new ATS providers ([BambooHR](https://github.com/career-ops-hq/career-ops/pull/1141), [Breezy HR](https://github.com/career-ops-hq/career-ops/pull/1185)), a [dashboard status-cell fix](https://github.com/career-ops-hq/career-ops/pull/1186) and an [agent-inbox feature](https://github.com/career-ops-hq/career-ops/pull/1472).
+**34 merged PRs** to [career-ops](https://github.com/career-ops-hq/career-ops) (⭐87k+): two new ATS providers ([BambooHR](https://github.com/career-ops-hq/career-ops/pull/1141), [Breezy HR](https://github.com/career-ops-hq/career-ops/pull/1185)), a [dashboard status-cell fix](https://github.com/career-ops-hq/career-ops/pull/1186) and an [agent-inbox feature](https://github.com/career-ops-hq/career-ops/pull/1472).
+
+Elsewhere: two merged pull requests in the Kotlin Multiplatform project template of the Mifos Initiative (openMF), more work in review there, and two open pull requests in Stably's Orca.
 
 Most of the rest are correctness fixes, each with a reproduction and a regression test, and each the same class of bug: code that reports success while doing the wrong thing. Non-Latin company names [collapsing into one and deleting a tracked application](https://github.com/career-ops-hq/career-ops/pull/2587). `$`-patterns in CV text [splicing the template into the resume](https://github.com/career-ops-hq/career-ops/pull/2588) at exit 0. A date filter [silently ignored in its `--flag=value` form](https://github.com/career-ops-hq/career-ops/pull/2589).
 
@@ -165,7 +173,7 @@ Most of the rest are correctness fixes, each with a reproduction and a regressio
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/siddharth-pandalai), [email](mailto:siddharthpandalai990@gmail.com), [Medium](https://medium.com/@siddharthpandalai990), [Stack Overflow](https://stackoverflow.com/users/12678663/siddharth-pandalai).
+[Interactive CV and resume](https://siddharth-pandalai.vercel.app/resume), [LinkedIn](https://linkedin.com/in/siddharth-pandalai), [email](mailto:siddharthpandalai990@gmail.com), [Medium](https://medium.com/@siddharthpandalai990), [Stack Overflow](https://stackoverflow.com/users/12678663/siddharth-pandalai).
 
 ---
 
