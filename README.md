@@ -83,18 +83,18 @@ checked against the Play Store and Internet Archive crawls rather than memory.
 
 Nothing became a library until a second consumer needed the same logic.
 
-- [**kmp-toolkit**](https://github.com/darkpandawarrior/kmp-toolkit): 46 modules. Typed `Result`, an MVI core, an offline-first store, network, security, on-device AI behind one seam, a 19-provider payment abstraction. MIT.
+- [**kmp-toolkit**](https://github.com/darkpandawarrior/kmp-toolkit): 52 modules. Typed `Result`, an MVI core, an offline outbox and sync engine, network, security, on-device AI behind one seam, a 20-provider payment abstraction. Apache-2.0. The `field-ops` sample runs the outbox end to end.
 - [**kmp-build-logic**](https://github.com/darkpandawarrior/kmp-build-logic): 18 authored convention plugins, vendored by `includeBuild` across five repos, so a version bump happens once.
 - [**kmp-app-template**](https://github.com/darkpandawarrior/kmp-app-template): the app shape the toolkit slots into, buildable on day one.
 
 <details>
-<summary><b>Dependency graph</b> &nbsp;·&nbsp; 46 modules, 64 internal edges, layered by computed depth</summary>
+<summary><b>Dependency graph</b> &nbsp;·&nbsp; 52 modules, 70 internal edges, layered by computed depth</summary>
 
 <br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/modules-dark.svg" />
-  <img src="assets/modules-light.svg" alt="kmp-toolkit dependency graph: 46 modules and 64 internal dependencies, laid out by computed dependency depth" width="100%" />
+  <img src="assets/modules-light.svg" alt="kmp-toolkit dependency graph: 52 modules and 70 internal dependencies, laid out by computed dependency depth" width="100%" />
 </picture>
 
 Parsed from `settings.gradle.kts` and each module's build file. The columns are
@@ -133,19 +133,20 @@ One platform, seen at different layers. Depth is behind the links.
 | **Platform ownership** | Jugnoo's white-label estate and the automation that shipped it | 173 apps on Play, 80% less delivery time |
 | **Platform and agentic** | ERP systems at Neev Technologies on one ERPNext and Frappe platform forked per client. I wrote the AI assistant layer, and every capability ships off by default with a test that proves it | 502 of 857 PRs merged across six repos |
 | **Agent harness** | A private repo that holds the AI layer for three coding CLIs: shared skills, agents, hooks, a swarm bus, cross-lab verification and a claim audit that checks every public line about my work | 484 PRs merged in about five months |
-| **Libraries and build** | [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit), [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic), [kmp-app-template](https://github.com/darkpandawarrior/kmp-app-template) | 46 modules, 18 plugins |
+| **Libraries and build** | [kmp-toolkit](https://github.com/darkpandawarrior/kmp-toolkit), [kmp-build-logic](https://github.com/darkpandawarrior/kmp-build-logic), [kmp-app-template](https://github.com/darkpandawarrior/kmp-app-template) | 52 modules, 18 plugins |
 | **Tooling** | The generators that draw this page, and the guards that fail when their data ages | every figure machine-checked |
 | **Writing and games** | [The Loopdown](https://github.com/darkpandawarrior/the-loopdown), [Gaddi](https://github.com/darkpandawarrior/Gaddi) | one war story, four platforms |
 
 <details>
-<summary><b>Everything else I maintain</b> &nbsp;·&nbsp; eight repositories, one line each</summary>
+<summary><b>Everything else I maintain</b> &nbsp;·&nbsp; nine repositories, one line each</summary>
 
 <br/>
 
 | Repo | What it is | Its number |
 |---|---|---|
-| [Doori](https://github.com/darkpandawarrior/Doori) | Mileage and trip tracking, offline-first, Ktor backend | 52 modules, 5 platforms |
-| [PaymentsLab-KMP](https://github.com/darkpandawarrior/PaymentsLab-KMP) | Every payment gateway behind one abstraction, each transaction's lifecycle visible | 44 modules |
+| [Doori](https://github.com/darkpandawarrior/Doori) | Mileage and trip tracking, offline-first, Ktor backend | 54 modules, 5 platforms |
+| [Trove](https://github.com/darkpandawarrior/Trove) | Find GitHub repositories, keep the ones you want and read them with no connection. Rebuilt in December 2026 from a 2023 Android prototype | Android, iOS, Desktop, Web |
+| [PaymentsLab-KMP](https://github.com/darkpandawarrior/PaymentsLab-KMP) | Every payment gateway behind one abstraction, each transaction's lifecycle visible | 50 modules |
 | [Gaddi](https://github.com/darkpandawarrior/Gaddi) | Bluffing card game, ISMCTS and LLM opponents on a byte-for-byte deterministic engine | Android, iOS, Desktop, Web |
 | [cv-siddharth](https://github.com/darkpandawarrior/cv-siddharth) | This portfolio: React 19, multi-provider LLM chat, and the generator farm behind every number | test count gated, not hand-typed |
 | [cv-siddharth-kmp](https://github.com/darkpandawarrior/cv-siddharth-kmp) | The same portfolio in one Kotlin `commonMain`, rendering to Wasm, Desktop, Android, iOS | near dependency-free |
