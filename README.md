@@ -5,7 +5,7 @@
   <img src="assets/hero-light.svg" alt="Siddharth Pandalai, Senior Android Engineer. Production work at Dice.tech, the Kotlin Multiplatform core extracted from it, the four apps that core carries, and what was published in the open." width="1000"/>
 </picture>
 
-Senior Android and Kotlin Multiplatform engineer, five years in Kotlin, now aiming at Lead and Principal roles. Since April 2026 I am Founding Engineer and Tech Lead at **Neev Technologies**, building ERP systems on ERPNext and Frappe. Before that, from June 2023 to October 2026, I was the technical owner and Product Owner of the Android platform at [Dice.tech](https://dice.tech/): ~964k lines, 772k of them Kotlin, serving **50,000+ MAU** and **22,000+ DAU**.
+Senior Android and Kotlin Multiplatform engineer, five years in Kotlin, now aiming at Lead and Principal roles. Since April 2026 I am Founding Engineer and Tech Lead at **Neev Technologies**, building ERP systems on ERPNext and Frappe. Before that, from June 2023 to August 2026, I was the technical owner and Product Owner of the Android platform at [Dice.tech](https://dice.tech/): ~964k lines, 772k of them Kotlin, serving **50,000+ MAU** and **22,000+ DAU**.
 
 [Portfolio](https://siddharth-pandalai.vercel.app) &nbsp;·&nbsp; [Interactive CV](https://siddharth-pandalai.vercel.app/resume) &nbsp;·&nbsp; [Hire me](https://siddharth-pandalai.vercel.app/hire) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/siddharth-pandalai)
 
